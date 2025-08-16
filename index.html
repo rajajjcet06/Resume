@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dr. G.RAJA — Associate Professor</title>
+  <meta name="description" content="Personal academic website for an Associate Professor: bio, research, publications, teaching, students, and contact." />
+  <style>
+    /* ===== SIMPLE, CLEAN, EDITABLE THEME ===== */
+    :root{
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #666666;
+      --brand: #2a6f97; /* change this to your favorite color */
+      --card: #f6f8fa;
+      --border: #e5e7eb;
+      --maxw: 1100px;
+    }
+
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Helvetica,Arial,sans-serif;line-height:1.6}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    img{max-width:100%;height:auto}
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px}
+
+    /* Header */
+    header{background:linear-gradient(180deg, #ffffff, #f8fafc);border-bottom:1px solid var(--border)}
+    .topbar{display:flex;flex-wrap:wrap;align-items:center;gap:20px}
+    .profile-pic{width:110px;height:110px;border-radius:50%;object-fit:cover;border:3px solid var(--border);}
+    .title{flex:1}
+    .title h1{margin:0;font-size:clamp(24px, 4vw, 36px)}
+    .title p{margin:6px 0 0;color:var(--muted)}
+
+    /* Nav */
+    nav{margin-top:14px}
+    nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px}
+    nav a{display:block;padding:8px 12px;border:1px solid var(--border);border-radius:999px;background:#fff}
+    nav a:hover{background:var(--card)}
+
+    /* Sections */
+    section{padding:28px 0;border-bottom:1px solid var(--border)}
+    section:last-of-type{border-bottom:none}
+    h2{margin:0 0 12px;font-size:clamp(20px, 3vw, 28px)}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px}
+
+    /* Simple grid */
+    .grid{display:grid;grid-template-columns:1fr;gap:16px}
+    @media (min-width: 800px){
+      .grid-2{grid-template-columns:1fr 1fr}
+      .grid-3{grid-template-columns:1fr 1fr 1fr}
+    }
+
+    /* Lists */
+    .clean-list{padding-left:18px}
+    .tag{display:inline-block;padding:2px 8px;border:1px solid var(--border);border-radius:999px;font-size:12px;color:var(--muted);margin-right:6px}
+
+    /* Footer */
+    footer{padding:28px 0;border-top:1px solid var(--border);color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="container">
+      <div class="topbar">
+        <!-- Replace profile.jpg with your photo file name -->
+        <img src="raja.jpg" alt="Portrait of Dr. Your Name" class="profile-pic" />
+        <div class="title">
+          <h1>Dr. G.RAJA</h1>
+          <p>Associate Professor of Computer Science · <a href="#contact">KL University</a></p>
+          <div style="margin-top:8px">
+            <span class="tag">AI</span>
+            <span class="tag">Databases</span>
+            <span class="tag">Machine Learning</span>
+          </div>
+        </div>
+      </div>
+
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#teaching experience">Teaching</a></li>
+          <li><a href="#students">Students</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+      <h2>About</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <p>
+            I am an Associate Professor at <strong>KL University </strong>. My work focuses on
+            <em>databases</em>, <em>distributed systems</em>, and <em>security</em>. I lead the <strong>Data Systems Lab</strong>,
+            where we build practical tools for large-scale data management.
+          </p>
+          <p>
+            Previously, I earned my Ph.D. from <strong>National Institute of Technology Tiruchirappalli</strong>, and I collaborate with
+            industry partners to translate research into real-world impact.
+          </p>
+        </div>
+        <div class="card">
+          <ul class="clean-list">
+            <li><strong>Email:</strong> rajajjcet06@kluniversity.in</li>
+            <li><strong>SCOPUS:</strong> <a href="http://www.scopus.com/inward/authorDetails.url?authorID=57210653019&partnerID=MN8TOARS">0000-0000-0000-0000</a></li>
+            <li><strong>Google Scholar:</strong> <a href="https://scholar.google.com/citations?user=xO8HRz0AAAAJ&hl=en">Link</a></li>
+            <li><strong>ORCID:</strong> <a href="https://orcid.org/0000-0002-4116-1682">0000-0000-0000-0000</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RESEARCH ===== -->
+    <section id="research">
+      <h2>Research</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <h3 style="margin-top:0">Theme 1: Scalable Storage</h3>
+          <p>Designing NoSQL stores with strong consistency and low latency for geo-distributed workloads.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Theme 2: Secure Data Processing</h3>
+          <p>Privacy-preserving analytics and access control for big data pipelines.</p>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Theme 3: Query Optimization</h3>
+          <p>Cost-based optimization for hybrid transactional/analytical processing (HTAP).</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PUBLICATIONS ===== -->
+    <section id="publications">
+      <h2>Selected Publications</h2>
+      <div class="card">
+        <ol class="clean-list">
+          <li>
+            <strong> 	Govindan Raja, Reka, Kumar,  and Sheba Kezia Malarchelvi PD. "AI and Deep Reinforcement Learning for Sentiment Analysis of Customer Reviews." Web Intelligence. Sage UK: London, England: SAGE Publications, 2025.
+            <br /> <br />
+          </li>
+          <li>
+            <strong>	G. Raja , Sivakumar, M., et al. "Transforming Arabic Text Analysis: Integrating Applied Linguistics with m-Polar Neutrosophic Set Mood Change and Depression on Social Media." International Journal of Neutrosophic Science (IJNS) 25.2 (2025).
+             <br /> <br />
+            </li>
+          <li>
+            <strong> G. Raja , Fancy, Chelladurai, et al. "Modelling of healthcare data analytics using optimal machine learning model in big data environment." Expert Systems 42.1 (2025).
+            <br />  <br />
+           
+            </li>
+          <li>
+            <strong> Raja, G., Reka, K., Murugesan, P., & Meenakshi Sundaram, S. (2024). Predicting Liver Disorders Using an Extreme Learning Machine. SN Computer Science, 5(6), 677.el in big data environment." Expert Systems 42.1 (2025).
+            <br /> <br />
+           </li>
+          <li>
+            <strong> 	G. Raja.  and Tanam, Aparna,  "Enhancing Cloud Security Through Block Chain: A Data Integrity and Trust Approach." International Journal of Safety & Security Engineering 14.5 (2024).
+            <br /> <br />
+          </li>
+          <li>
+            <strong> 	G. Raja , Nelakuditi, Nikhil Chand, et al. "Secure File Operations: Using Advanced Encryption Standard for Strong Data Protection." International Journal of Safety & Security Engineering 14.3 (2024).
+            <br /> <br />
+            
+          </li>
+          <li>
+            <strong> 	Priyadarsini, N. Indira, and Raja Govindan. "Federated Learning Implementation with Privacy Leakage Prevention for Hand-Written Digit Recognition." International journal of electrical and computer engineering systems 15.5 (2024): 415-425.
+            <br /> <br />
+            
+          </li>
+          <li>
+            <strong> 	Raja G, Chellammal P, P D Sheeba and K.Reka, “Fast and Effective Intrusion Detection Using Multi-Layered Deep Learning Networks”, International Journal of Web Services Research, Volume 19, Issue 1, Article 14.,2022 IGI Global. 
+            <br /> <br />
+            
+          </li>
+          <li>
+            <strong> 	Raja G, Srinivasulu Reddy U., “Solve DNA Sequence Assembly Problem Using Hybrid Crow Search Optimization and Multi Classification Techniques”, International Journal of Information Technology, 14, 2541–2547,2022, Springer.             <br />
+              <br /> 
+          </li>
+          <li>
+            <strong> 	Raja G, Srinivasulu Reddy U., “DNA Fragment Assembly Using Hybridized Catfish PSO,” International Journal of Software Innovation, IGI Global, vol 9 (2), 2021.  
+            <br /> <br />
+           
+          </li>
+          <li>
+            <strong> Raja G, Srinivasulu Reddy U., “Maximum Exact Matches for High Throughput Genome Subsequence Assembly,” IETE Journal of Research, vol 66 (2), pp. 56-65, 2019.  
+            <br /> <br />
+           
+          </li>
+          <li>
+            <strong> Raja G, Srinivasulu Reddy U., “Genome Subsequence Assembly using Approximate matching Techniques in Hadoop”, International Journal of Knowledge Discovery and Bioinformatics, IGI Global, vol 7, pp. 83-97, 2017.
+            <br /> <br />
+           
+          </li>
+        </li>
+        <li>
+          <strong> 	Raja G, Srinivasulu Reddy U., “A survey on NGS - Short Read Alignment in High-Performance Computing Environment”, International Journal of Research in Engineering and Technology, vol 3, pp. 26-32, 2015. 
+          <br /> <br />
+         
+        </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== TEACHING ===== -->
+    <section id="teaching">
+      <h2>Teaching Experience</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3 style="margin-top:0">
+            Associate Professor </br>
+            (KL University, Vijayawada, AP	
+            2021 - Present)
+            </h3>
+          
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Assistant Professor </br>
+            (J.J College of Engineering and Technology, Trichy	2012 – 2020)
+          </h3>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STUDENTS ===== -->
+    <section id="students">
+      <h2>Students</h2>
+      <div class="card">
+        <ul class="clean-list">
+          <li><strong>Ph.D.</strong> Aparna Tanam  — Cloud Security (2021–present)</li>
+          <li><strong>Ph.D.</strong>N. Indira Priyadarsini  — Federated Learning (2021–present)</li>
+          <li><strong>M.S.</strong> Rama Krishnana— Privacy-preserving ML (2023)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <p><strong>Email:</strong> rajajjcet06@kluniversity.in</p>
+          <p><strong>Address:</strong> Dept. of Computer Science, KL University, Vaddesswaram,AP,India</p>
+          <p><strong>Social:</strong> <a href="#">LinkedIn</a> · <a href="#">GitHub</a></p>
+        </div>
+        
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © <span id="year"></span> Dr. G.Raja · Last updated: <span id="updated"></span>
+    </div>
+  </footer>
+
+  <script>
+    // Auto-fill footer dates
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('updated').textContent = new Date().toLocaleDateString();
+  </script>
+</body>
+</html>
